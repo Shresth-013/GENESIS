@@ -124,7 +124,7 @@ GENESIS/
 
 ---
 
-## 🚀 Installation & Setup
+## 🚀🚀 Installation & Setup
 ### Prerequisites
 - **Node.js** ≥ 22 (Node 23 recommended)
 - **npm** ≥ 10
